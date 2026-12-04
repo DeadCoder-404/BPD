@@ -102,13 +102,13 @@ This tool is designed for **authorized penetration testing**, with first-class s
 nethunter
 
 # clone and set up
-git clone https://github.com/YOUR_USERNAME/hidinject.git
-cd hidinject
-chmod +x setup.sh
-./setup.sh
+https://github.com/DeadCoder-404/BPD.git
+cd BPD
+sudo apt update
+sudo apt install -y bluez bluez-tools bluez-hcidump libbluetooth-dev \
+                    python3-pip python3-dbus python3-gi git gcc
+python3 main.py
 ```
-
-`setup.sh` installs BlueZ, Python deps, starts a system `dbus-daemon`, and installs the Python requirements in one go.
 
 ### On a Linux laptop
 
@@ -116,9 +116,9 @@ chmod +x setup.sh
 sudo apt update
 sudo apt install -y bluez bluez-tools bluez-hcidump libbluetooth-dev \
                     python3-pip python3-dbus python3-gi git gcc
-git clone https://github.com/YOUR_USERNAME/hidinject.git
-cd hidinject
-pip3 install -r requirements.txt
+https://github.com/DeadCoder-404/BPD.git
+cd BPD
+python3 main.py 
 ```
 
 ---
