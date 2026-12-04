@@ -1,7 +1,7 @@
 # HIDInject
 
 <p align="center">
-  <img src="INSERT_IMAGE_URL_HERE" alt="HIDInject banner" width="600"/>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGPBA4fmRmydvA87rk_P_EHn7cAeixj2o2XllMMtUisg&s=10" alt="HIDInject banner" width="600"/>
 </p>
 
 <p align="center">
@@ -40,8 +40,6 @@
 **HIDInject** is a Python terminal tool that exploits **CVE-2023-45866**, an authentication bypass in the Bluetooth HID host state machine affecting **Android, Linux (BlueZ), macOS, and iOS**. A nearby attacker can force-pair with a vulnerable device as a fake Bluetooth keyboard — with **no user confirmation** — and then inject arbitrary keystrokes, effectively controlling the target as if a physical keyboard were attached.
 
 This tool is designed for **authorized penetration testing**, with first-class support for running on a **rooted Android phone** via Kali NetHunter — meaning the entire attack chain fits in your pocket.
-
-> Reference research: [Marc Newlin (SkySafe) — "Hi, My Name is Keyboard"](https://github.com/marcnewlin/hi_my_name_is_keyboard)
 
 ---
 
@@ -283,10 +281,3 @@ hidinject/
 
 ---
 
-## Credits
-
-- **Marc Newlin** ([@_zc00l](https://twitter.com/marcnewlin) / [SkySafe](https://www.skysafe.io)) — original discovery and the [hi_my_name_is_keyboard](https://github.com/marcnewlin/hi_my_name_is_keyboard) reference PoC
-- **BlueDucky** ([pentestfunctions](https://github.com/pentestfunctions/BlueDucky)) — DuckyScript integration ideas
-- BlueZ project — the Bluetooth stack this tool drives
-
----
